@@ -1,0 +1,983 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pulse Connect | Blood Donation Platform</title>
+    <meta name="description" content="Pulse Connect helps people find blood donors, nearby hospitals, and donation support quickly and easily.">
+    <meta name="keywords" content="blood donation, blood donors, emergency blood, Pulse Connect, pulseconnnt">
+    <meta name="robots" content="index,follow">
+    <link rel="canonical" href="https://pulseconnect.com/">
+    <meta property="og:title" content="Pulse Connect | Blood Donation Platform">
+    <meta property="og:description" content="Find blood donors, nearby hospitals, and donate blood through Pulse Connect.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://pulseconnect.com/">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=1200&q=80">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Pulse Connect | Blood Donation Platform">
+    <meta name="twitter:description" content="Find blood donors, nearby hospitals, and donate blood through Pulse Connect.">
+</head>
+<body>
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pulse Connect | Blood Donation Platform</title>
+  <meta name="description" content="Pulse Connect helps people find blood donors, nearby hospitals, and donation support quickly and easily.">
+  <meta name="keywords" content="blood donation, blood donors, emergency blood, Pulse Connect, pulseconnnt">
+  <meta name="robots" content="index,follow">
+  <link rel="canonical" href="https://pulseconnect.com/">
+  <meta property="og:title" content="Pulse Connect | Blood Donation Platform">
+  <meta property="og:description" content="Find blood donors, nearby hospitals, and donate blood through Pulse Connect.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://pulseconnect.com/">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=1200&q=80">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Pulse Connect | Blood Donation Platform">
+  <meta name="twitter:description" content="Find blood donors, nearby hospitals, and donate blood through Pulse Connect.">
+  <style>
+    :root {
+      --primary: #d90429;
+      --primary-dark: #ef233c;
+      --light: #f8f9fa;
+      --text: #333;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: var(--light);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    header {
+      background: #ffffff;
+      padding: 20px 8%;
+      display: flex;
+      align-items: center;
+      gap: 15px;
+      flex-wrap: wrap;
+      color: var(--primary);
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+    }
+
+    .header-search {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      background: #fff5f6;
+      border: 1px solid #ffd6d6;
+      border-radius: 999px;
+      padding: 8px;
+      flex: 1;
+      max-width: 420px;
+      min-width: 220px;
+    }
+
+    .header-search input {
+      border: none;
+      outline: none;
+      background: transparent;
+      color: var(--text);
+      width: 100%;
+      padding: 6px 10px;
+      font-size: 15px;
+    }
+
+    .header-search input::placeholder {
+      color: #8a4f5b;
+    }
+
+    .header-search button {
+      border: none;
+      background: var(--primary);
+      color: white;
+      padding: 8px 14px;
+      border-radius: 999px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+      flex-wrap: wrap;
+      flex: 1;
+      min-width: 220px;
+    }
+
+    .logo {
+      font-size: 30px;
+      font-weight: bold;
+    }
+
+    nav {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      color: var(--primary);
+      text-decoration: none;
+      font-size: 18px;
+      padding: 8px 12px;
+      border-radius: 999px;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      background: #ffe5e9;
+      color: var(--primary-dark);
+    }
+
+    .signin-btn {
+      background: #ffe3e8;
+      color: var(--primary);
+      padding: 10px 20px;
+      border-radius: 25px;
+      font-weight: bold;
+      text-decoration: none;
+      transition: 0.3s;
+      margin-left: auto;
+      order: 3;
+    }
+
+    .profile-badge {
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      background: #ffe3e8;
+      color: var(--primary);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      font-weight: bold;
+      font-size: 18px;
+      margin-left: auto;
+      cursor: pointer;
+    }
+
+    .signin-btn:hover {
+      background: #ffd6d6;
+    }
+
+    .hero {
+      min-height: 90vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      background: linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)),
+        url("https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=1400&q=80");
+      background-size: cover;
+      background-position: center;
+      color: white;
+      padding: 20px;
+    }
+
+    .hero h1 {
+      font-size: clamp(2.2rem, 5vw, 3.75rem);
+      margin-bottom: 20px;
+    }
+
+    .hero p {
+      font-size: 22px;
+      margin-bottom: 30px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 15px 35px;
+      background: white;
+      color: var(--primary);
+      font-weight: bold;
+      text-decoration: none;
+      border-radius: 40px;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: #ffd6d6;
+      transform: scale(1.05);
+    }
+
+    .features {
+      padding: 70px 8%;
+      text-align: center;
+    }
+
+    .donor-form-section {
+      padding: 20px 8% 70px;
+    }
+
+    .donor-form-card {
+      background: white;
+      border-radius: 18px;
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+      padding: 30px;
+      max-width: 700px;
+      margin: 0 auto;
+    }
+
+    .donor-form-card h2 {
+      color: var(--primary);
+      margin-bottom: 10px;
+    }
+
+    .donor-form-card p {
+      color: #555;
+      margin-bottom: 20px;
+    }
+
+    .donor-form-card input,
+    .donor-form-card select,
+    .donor-form-card button {
+      width: 100%;
+      padding: 12px;
+      margin-bottom: 12px;
+      border-radius: 10px;
+      border: 1px solid #ddd;
+    }
+
+    .donor-form-card button {
+      background: var(--primary);
+      color: white;
+      border: none;
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    .donor-message {
+      margin-top: 10px;
+      padding: 12px;
+      border-radius: 10px;
+      background: #fff5f6;
+      color: #444;
+    }
+
+    .search-box {
+      margin-top: 25px;
+      background: white;
+      padding: 25px;
+      border-radius: 16px;
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+      text-align: left;
+    }
+
+    .search-box h3 {
+      color: var(--primary);
+      margin-bottom: 12px;
+    }
+
+    .search-box input,
+    .search-box select,
+    .search-box button {
+      width: 100%;
+      padding: 12px;
+      margin-bottom: 12px;
+      border-radius: 10px;
+      border: 1px solid #ddd;
+    }
+
+    .search-box button {
+      background: var(--primary);
+      color: white;
+      border: none;
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    .features h2,
+    .cta h2 {
+      font-size: 40px;
+      color: var(--primary);
+      margin-bottom: 40px;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 25px;
+    }
+
+    .card {
+      background: white;
+      padding: 30px;
+      border-radius: 15px;
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-10px);
+    }
+
+    .card h3 {
+      color: var(--primary);
+      margin: 15px 0;
+    }
+
+    .search-form {
+      margin-top: 25px;
+      background: white;
+      padding: 25px;
+      border-radius: 16px;
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+      text-align: left;
+    }
+
+    .search-form h3 {
+      color: var(--primary);
+      margin-bottom: 12px;
+    }
+
+    .search-form input,
+    .search-form select,
+    .search-form button {
+      width: 100%;
+      padding: 12px;
+      margin-bottom: 12px;
+      border-radius: 10px;
+      border: 1px solid #ddd;
+    }
+
+    .search-form button {
+      background: var(--primary);
+      color: white;
+      border: none;
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    .result-box {
+      margin-top: 10px;
+      padding: 12px;
+      background: #fff5f6;
+      border-left: 4px solid var(--primary);
+      border-radius: 8px;
+      color: #444;
+    }
+
+    .donor-cta {
+      padding: 20px 8% 40px;
+    }
+
+    .donor-cta-box {
+      background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+      color: white;
+      border-radius: 20px;
+      padding: 30px 24px;
+      text-align: center;
+      max-width: 700px;
+      margin: 0 auto;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+    }
+
+    .donor-cta-box h2 {
+      font-size: 32px;
+      margin-bottom: 8px;
+    }
+
+    .donor-cta-box p {
+      margin-bottom: 16px;
+      font-size: 16px;
+      opacity: 0.95;
+    }
+
+    .contact-section {
+      padding: 20px 8% 70px;
+    }
+
+    .contact-card {
+      background: white;
+      border-radius: 16px;
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+      padding: 25px;
+      text-align: center;
+    }
+
+    .contact-card h1 {
+      color: var(--primary);
+      margin-bottom: 10px;
+      font-size: 32px;
+    }
+
+    .contact-card p {
+      margin-bottom: 8px;
+      color: #444;
+    }
+
+    .developer-grid {
+      margin-top: 20px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 20px;
+    }
+
+    .developer {
+      background: #fff5f6;
+      border: 1px solid #ffd6d6;
+      border-radius: 14px;
+      padding: 18px 12px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 8px;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .developer:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08);
+    }
+
+    .developer img {
+      width: 100px;
+      height: 100px;
+      object-fit: cover;
+      border-radius: 50%;
+      border: 3px solid var(--primary);
+      background: #eee;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.12);
+    }
+
+    .developer h3 {
+      color: var(--primary);
+      font-size: 16px;
+      margin: 0;
+    }
+
+    .developer p {
+      margin: 0;
+      color: #444;
+      font-size: 14px;
+    }
+
+    .map-section {
+      padding: 20px 8% 70px;
+    }
+
+    .map-card {
+      background: white;
+      border-radius: 20px;
+      box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+      overflow: hidden;
+      display: grid;
+      grid-template-columns: 1fr 1.2fr;
+      gap: 0;
+    }
+
+    .map-content {
+      padding: 35px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .map-content h2 {
+      color: var(--primary);
+      font-size: 32px;
+      margin-bottom: 15px;
+    }
+
+    .map-content p {
+      margin-bottom: 20px;
+      color: #555;
+    }
+
+    .map-frame {
+      width: 100%;
+      min-height: 360px;
+      border: 0;
+    }
+
+    .map-status {
+      margin-top: 12px;
+      color: #777;
+      font-size: 14px;
+    }
+
+    .blood-info-section {
+      padding: 20px 8% 70px;
+    }
+
+    .blood-info-section h2 {
+      font-size: 36px;
+      color: var(--primary);
+      margin-bottom: 25px;
+      text-align: center;
+    }
+
+    .blood-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 20px;
+    }
+
+    .blood-card {
+      background: white;
+      padding: 25px;
+      border-radius: 16px;
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+    }
+
+    .blood-card h3 {
+      color: var(--primary);
+      margin-bottom: 10px;
+    }
+
+    .blood-card p {
+      margin-bottom: 12px;
+      color: #555;
+    }
+
+    .blood-card ul {
+      padding-left: 20px;
+      color: #444;
+    }
+
+    .blood-card li {
+      margin-bottom: 6px;
+    }
+
+    .facility-section {
+      padding: 0 8% 70px;
+    }
+
+    .facility-wrapper {
+      background: white;
+      border-radius: 18px;
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+      overflow: hidden;
+      padding: 20px;
+    }
+
+    .facility-list {
+      padding: 0;
+    }
+
+    .facility-list h3 {
+      color: var(--primary);
+      margin-bottom: 15px;
+    }
+
+    .facility-item {
+      padding: 12px 14px;
+      border-radius: 10px;
+      margin-bottom: 10px;
+      cursor: pointer;
+      background: #fff5f6;
+      transition: 0.2s;
+    }
+
+    .facility-item:hover,
+    .facility-item.active {
+      background: var(--primary);
+      color: white;
+    }
+
+    .facility-details {
+      padding: 20px 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .facility-details h4 {
+      color: var(--primary);
+      margin-bottom: 10px;
+      font-size: 22px;
+    }
+
+    .facility-details p {
+      margin-bottom: 8px;
+      color: #555;
+    }
+
+    .facility-details strong {
+      color: #222;
+    }
+
+    .cta {
+      background: var(--primary-dark);
+      padding: 70px 20px;
+      text-align: center;
+      color: white;
+    }
+
+    .popup {
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.6);
+      display: none;
+      justify-content: center;
+      align-items: center;
+      z-index: 20;
+    }
+
+    .popup-box {
+      background: white;
+      width: min(90%, 400px);
+      padding: 30px;
+      border-radius: 15px;
+      position: relative;
+    }
+
+    .close {
+      position: absolute;
+      top: 15px;
+      right: 15px;
+      font-size: 24px;
+      cursor: pointer;
+    }
+
+    .popup h2 {
+      margin-bottom: 15px;
+      color: var(--primary);
+    }
+
+    .popup input {
+      width: 100%;
+      padding: 12px;
+      margin-bottom: 15px;
+      border: 1px solid #ddd;
+      border-radius: 8px;
+    }
+
+    .popup button {
+      width: 100%;
+      padding: 12px;
+      border: none;
+      background: var(--primary);
+      color: white;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+
+    footer {
+      background: #222;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+
+    @media (max-width: 700px) {
+      header {
+        flex-direction: column;
+        gap: 15px;
+      }
+
+      nav {
+        justify-content: center;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <div class="logo">❤️ Pulse Connect</div>
+      <a href="login.html" class="signin-btn" id="signinBtn">Sign In</a>
+      <div class="profile-badge" id="profileBadge" title="Signed in">U</div>
+    </div>
+
+    <form class="header-search" onsubmit="event.preventDefault(); document.getElementById('bloodTypeInput').focus(); document.getElementById('bloodTypeInput').scrollIntoView({behavior:'smooth', block:'center'});">
+      <input type="text" placeholder="Search blood, location..." />
+      <button type="submit">Search</button>
+    </form>
+
+    <nav>
+      <a href="#home">Home</a>
+      <a href="donate.html">Donate</a>
+      <a href="#services">Find Blood</a>
+      <a href="#nearbyHospitals">Hospitals</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero" id="home">
+    <div>
+      <h1>"# Donate Blood, Save Lives"</h1>
+      <p>Pulse Connect connects blood donors with patients instantly.</p>
+    </div>
+  </section>
+
+  <section class="features" id="services">
+    <h2>Our Services</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>🩸 Search for Blood</h3>
+        <p>Find blood support quickly and easily.</p>
+      </div>
+      <div class="card" onclick="window.location.href='donate.html'" style="cursor:pointer;">
+        <h3>🩸 Donate Blood</h3>
+        <p>Register as a donor and help save lives anytime.</p>
+      </div>
+      <div class="card" onclick="document.getElementById('hospitalSection').scrollIntoView({behavior:'smooth'})" style="cursor:pointer;">
+        <h3>🏥 Hospitals</h3>
+        <p>Connect with nearby hospitals and blood banks.</p>
+      </div>
+      <div class="card" onclick="window.open('https://www.google.com/maps/search/hospitals+near+me', '_blank', 'noopener,noreferrer')" style="cursor:pointer;">
+        <h3>📍 Find Nearby Locations</h3>
+        <p>Find the nearest available blood banks and donor points using GPS location services.</p>
+      </div>
+    </div>
+
+    <div class="search-form">
+      <h3>Search for Blood</h3>
+      <select id="bloodTypeInput">
+        <option value="">Select Blood Group</option>
+        <option>A+</option>
+        <option>A-</option>
+        <option>B+</option>
+        <option>B-</option>
+        <option>AB+</option>
+        <option>AB-</option>
+        <option>O+</option>
+        <option>O-</option>
+      </select>
+      <input type="text" id="locationInput" placeholder="Location" />
+      <input type="text" id="nameInput" placeholder="Donor Name" />
+      <button type="button" onclick="searchBlood()">Search</button>
+      <div class="result-box" id="searchResult">Enter blood group, location, and donor name to search.</div>
+    </div>
+  </section>
+
+  <section class="donor-cta">
+    <div class="donor-cta-box">
+      <h2>Become Donor</h2>
+      <p>Join our lifesaving community and help save lives today.</p>
+      <a href="#" class="btn" onclick="event.preventDefault(); openDonorForm();">Become Donor</a>
+    </div>
+  </section>
+
+  <section class="donor-form-section" id="donorFormSection" style="display:none;">
+    <div class="donor-form-card">
+      <h2>Donor Registration</h2>
+      <p>Fill in your details to join as a donor.</p>
+      <form id="donorFormElement" onsubmit="event.preventDefault(); submitDonorForm();">
+        <input type="text" id="donorName" placeholder="Name" required>
+        <input type="email" id="donorEmail" placeholder="Email" required>
+        <input type="tel" id="donorPhone" placeholder="Number" required>
+        <input type="text" id="donorAddress" placeholder="Address" required>
+        <select id="donorBloodGroup" required>
+          <option value="">Select Blood Group</option>
+          <option>A+</option>
+          <option>A-</option>
+          <option>B+</option>
+          <option>B-</option>
+          <option>AB+</option>
+          <option>AB-</option>
+          <option>O+</option>
+          <option>O-</option>
+        </select>
+        <button type="submit">Register</button>
+      </form>
+      <div class="donor-message" id="donorMessage">Please fill in your details.</div>
+    </div>
+  </section>
+
+  <section class="map-section" id="nearbyHospitals">
+    <div class="map-card">
+      <div class="map-content">
+        <h2>Find nearby hospitals from your current location</h2>
+        <p>Locate nearby blood banks, hospitals, and donor points quickly with Google Maps using your current GPS location.</p>
+        <a href="#" id="locationMapLink" class="btn">Use My Current Location</a>
+        <p id="mapStatus" class="map-status">Allow location access to view nearby hospitals.</p>
+      </div>
+      <iframe
+        id="mapFrame"
+        class="map-frame"
+        src="https://www.google.com/maps?q=nearby+hospitals&z=12&output=embed"
+        allowfullscreen=""
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"
+      ></iframe>
+    </div>
+  </section>
+
+  <div id="loginPopup" class="popup" role="dialog" aria-modal="true" aria-label="Sign in">
+    <div class="popup-box">
+      <span class="close" onclick="closeLogin()">&times;</span>
+      <h2>Sign In</h2>
+      <input type="text" placeholder="Phone Number">
+      <input type="password" placeholder="Password">
+      <button type="button" onclick="signInUser()">Login</button>
+    </div>
+  </div>
+
+  <section class="contact-section" id="contact">
+    <div class="contact-card">
+      <h1>Developer Contact</h1>
+      <p>Meet the people behind Pulse Connect.</p>
+
+      <div class="developer-grid">
+        <div class="developer">
+          <img src="file:///C:/Users/yvenk/Downloads/WhatsApp%20Image%202026-07-05%20at%2007.49.00%20(1).jpeg" alt="Naresh">
+          <h3>K. Naresh Royal</h3>
+          <p>Contact: 7670938928</p>
+        </div>
+
+        <div class="developer">
+          <img src="images/raghu.jpg" alt="Raghu">
+          <h3>Raghu Reddy</h3>
+          <p>Contact: 9573149092</p>
+        </div>
+
+        <div class="developer">
+          <img src="images/pradeep.jpg" alt="Pradeep">
+          <h3>Pradeep Reddy</h3>
+          <p>Contact: 9347104390</p>
+        </div>
+
+        <div class="developer">
+          <img src="images/madiha.jpg" alt="Madiha">
+          <h3>Madiha Noorain</h3>
+          <p>Contact: 6303639704</p>
+        </div>
+
+        <div class="developer">
+          <img src="images/farzana.jpg" alt="Farzana">
+          <h3>Farzana Momin</h3>
+          <p>Contact: 8125605612</p>
+        </div>
+      </div>
+
+      <p style="margin-top: 16px;">For any app issues or feedback, please contact us.</p>
+    </div>
+  </section>
+
+  <footer>
+    <p>� 2026 Pulse Connect | Designed with ??</p>
+  </footer>
+
+  <script>
+    function searchBlood() {
+      const bloodType = document.getElementById("bloodTypeInput").value;
+      const location = document.getElementById("locationInput").value.trim().toLowerCase();
+      const name = document.getElementById("nameInput").value.trim().toLowerCase();
+      const resultBox = document.getElementById("searchResult");
+
+      const donors = [
+        { name: "Rahul Kumar", bloodType: "O+", location: "chennai" },
+        { name: "Anita Rao", bloodType: "A+", location: "madurai" },
+        { name: "Mohammed Ali", bloodType: "B-", location: "coimbatore" },
+        { name: "Sara Khan", bloodType: "AB+", location: "chennai" }
+      ];
+
+      const match = donors.find(donor => {
+        const matchesBlood = !bloodType || donor.bloodType === bloodType;
+        const matchesLocation = !location || donor.location.includes(location);
+        const matchesName = !name || donor.name.toLowerCase().includes(name);
+        return matchesBlood && matchesLocation && matchesName;
+      });
+
+      if (match) {
+        resultBox.innerHTML = `<strong>Match Found</strong><br>Name: ${match.name}<br>Blood Group: ${match.bloodType}<br>Location: ${match.location}`;
+      } else {
+        resultBox.textContent = "No matching donor found.";
+      }
+    }
+
+    function openDonorForm() {
+      const donorFormSection = document.getElementById("donorFormSection");
+      donorFormSection.style.display = "block";
+      donorFormSection.scrollIntoView({ behavior: "smooth", block: "start" });
+    }
+
+    function submitDonorForm() {
+      const name = document.getElementById("donorName").value.trim();
+      const email = document.getElementById("donorEmail").value.trim();
+      const phone = document.getElementById("donorPhone").value.trim();
+      const address = document.getElementById("donorAddress").value.trim();
+      const bloodGroup = document.getElementById("donorBloodGroup").value;
+      const message = document.getElementById("donorMessage");
+
+      if (!name || !email || !phone || !address || !bloodGroup) {
+        message.textContent = "Please complete all fields before registering.";
+        return;
+      }
+
+      message.innerHTML = `<strong>Thank you!</strong> ${name} has been registered as a donor with blood group ${bloodGroup}.`;
+      document.getElementById("donorFormElement").reset();
+    }
+
+    function openLogin() {
+      document.getElementById("loginPopup").style.display = "flex";
+    }
+
+    function closeLogin() {
+      document.getElementById("loginPopup").style.display = "none";
+    }
+
+    function signInUser() {
+      const nameInput = document.querySelector('#loginPopup input[type="text"]');
+      const name = nameInput.value.trim();
+      const profileBadge = document.getElementById('profileBadge');
+      const signinBtn = document.getElementById('signinBtn');
+      if (name) {
+        const initial = name.charAt(0).toUpperCase();
+        profileBadge.textContent = initial;
+        profileBadge.style.display = 'flex';
+        signinBtn.style.display = 'none';
+        closeLogin();
+      }
+    }
+
+    document.addEventListener("click", function (event) {
+      var popup = document.getElementById("loginPopup");
+      if (event.target === popup) {
+        closeLogin();
+      }
+    });
+
+    document.addEventListener("keydown", function (event) {
+      if (event.key === "Escape") {
+        closeLogin();
+      }
+    });
+
+    const locationMapLink = document.getElementById("locationMapLink");
+    const mapFrame = document.getElementById("mapFrame");
+    const mapStatus = document.getElementById("mapStatus");
+
+    locationMapLink.addEventListener("click", function (event) {
+      event.preventDefault();
+      if (!navigator.geolocation) {
+        mapStatus.textContent = "Geolocation is not supported by this browser.";
+        return;
+      }
+
+      mapStatus.textContent = "Finding your location...";
+      navigator.geolocation.getCurrentPosition(
+        function (position) {
+          const lat = position.coords.latitude;
+          const lng = position.coords.longitude;
+          const mapsUrl = `https://www.google.com/maps?q=hospitals+near+${lat},${lng}&z=13`;
+          mapFrame.src = `https://www.google.com/maps?q=hospitals+near+${lat},${lng}&z=13&output=embed`;
+          locationMapLink.href = mapsUrl;
+          locationMapLink.target = "_blank";
+          locationMapLink.rel = "noopener noreferrer";
+          mapStatus.textContent = "Showing hospitals near your current location.";
+        },
+        function () {
+          mapStatus.textContent = "Location access was denied. Please allow location access.";
+        }
+      );
+    });
+  </script>
+</body>
+</html>
